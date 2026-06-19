@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSG4-3arsenal - Góc lượng giác và giá trị lượng giác</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">PSG4-3arsenal</div>
+            <h1>GÓC LƯỢNG GIÁC VÀ GIÁ TRỊ LƯỢNG GIÁC</h1>
+            <p class="subtitle">Chương 1 - Toán 11 Kết nối tri thức</p>
+        </header>
+
+        <nav class="lesson-nav">
+            <button class="nav-btn active" data-section="theory">Lý thuyết</button>
+            <button class="nav-btn" data-section="formulas">Công thức</button>
+            <button class="nav-btn" data-section="exercises">Bài tập</button>
+            <button class="nav-btn" data-section="tools">Công cụ</button>
+        </nav>
+
+        <main>
+            <section id="theory" class="content-section active">
+                <div class="theory-content">
+                    <h2>1. KHÁI NIỆM GÓC LƯỢNG GIÁC</h2>
+                    
+                    <div class="theory-block">
+                        <h3>1.1. Góc hình học và góc lượng giác</h3>
+                        <p>Trong hình học thông thường, góc được xác định bởi hai tia chung gốc và có số đo từ 0° đến 180° (hoặc 0 đến π radian). Tuy nhiên, trong lượng giác, ta mở rộng khái niệm góc: Góc lượng giác được sinh ra bởi hai tia Ou và Ov cùng gốc O, nhưng có sự phân biệt giữa tia đầu Ou và tia cuối Ov, kèm theo chiều quay từ Ou đến Ov.</p>
+                        <p>Quy ước về chiều quay:</p>
+                        <ul>
+                            <li>Chiều dương: ngược chiều kim đồng hồ (chiều quay dương)</li>
+                            <li>Chiều âm: cùng chiều kim đồng hồ</li>
+                        </ul>
+                        <p>Góc lượng giác (Ou, Ov) được ký hiệu là ∠(Ou, Ov). Số đo của góc lượng giác có thể nhận mọi giá trị thực, không giới hạn trong đoạn [0°; 180°].</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>1.2. Đơn vị đo góc lượng giác</h3>
+                        <p>Có hai đơn vị đo góc lượng giác thường dùng:</p>
+                        <ul>
+                            <li><strong>Độ (°)</strong>: Một vòng tròn đầy đủ là 360°.</li>
+                            <li><strong>Radian (rad)</strong>: Một vòng tròn đầy đủ là 2π rad. Radian là đơn vị đo góc dựa trên độ dài cung tròn. Một góc có số đo α rad ứng với cung tròn có độ dài bằng α nhân với bán kính.</li>
+                        </ul>
+                        <p><strong>Công thức chuyển đổi</strong>:</p>
+                        <div class="formula-box">
+                            <p>α (rad) = (π/180) × α (độ)</p>
+                            <p>α (độ) = (180/π) × α (rad)</p>
+                        </div>
+                        <p>Ví dụ: 180° = π rad; 90° = π/2 rad; 60° = π/3 rad; 45° = π/4 rad; 30° = π/6 rad.</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>1.3. Đường tròn lượng giác</h3>
+                        <p>Đường tròn lượng giác là đường tròn có bán kính bằng 1, tâm trùng với gốc tọa độ O(0;0) trong mặt phẳng Oxy. Trên đường tròn lượng giác:</p>
+                        <ul>
+                            <li>Điểm A(1;0) được chọn làm gốc của đường tròn lượng giác.</li>
+                            <li>Chiều dương là chiều ngược chiều kim đồng hồ, chiều âm là chiều cùng chiều kim đồng hồ.</li>
+                            <li>Mỗi góc lượng giác (α) tương ứng với một điểm M duy nhất trên đường tròn lượng giác sao cho số đo cung AM = α (tính theo radian).</li>
+                        </ul>
+                        <p>Đường tròn lượng giác là công cụ trực quan quan trọng để xác định giá trị lượng giác của các góc.</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>1.4. Hệ thức Salơ (Sa-lơ) cho góc lượng giác</h3>
+                        <p>Nếu có ba tia Ou, Ov, Ow chung gốc O thì:</p>
+                        <div class="formula-box">
+                            <p>∠(Ou, Ov) + ∠(Ov, Ow) = ∠(Ou, Ow) (mod k·360° hoặc k·2π rad)</p>
+                        </div>
+                        <p>Hệ thức này tương tự hệ thức cộng góc nhưng có thêm modulo cho phép sai khác một bội số nguyên của vòng tròn.</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>2. GIÁ TRỊ LƯỢNG GIÁC CỦA GÓC LƯỢNG GIÁC</h3>
+                        <p>Trên đường tròn lượng giác, xét góc lượng giác có số đo α (rad hoặc độ). Gọi M là điểm trên đường tròn lượng giác xác định bởi góc α, với tọa độ M(x; y). Khi đó:</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>2.1. Định nghĩa sin, cos, tan, cot</h3>
+                        <ul>
+                            <li><strong>sin α</strong> = tung độ của điểm M = y.</li>
+                            <li><strong>cos α</strong> = hoành độ của điểm M = x.</li>
+                            <li><strong>tan α</strong> = sin α / cos α = y/x (với cos α ≠ 0, tức x ≠ 0).</li>
+                            <li><strong>cot α</strong> = cos α / sin α = x/y (với sin α ≠ 0, tức y ≠ 0).</li>
+                        </ul>
+                        <p>Các giá trị sin α, cos α, tan α, cot α được gọi là các giá trị lượng giác của góc lượng giác α.</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>2.2. Tính chất</h3>
+                        <ul>
+                            <li>Với mọi góc α, ta luôn có: -1 ≤ sin α ≤ 1 và -1 ≤ cos α ≤ 1.</li>
+                            <li>sin² α + cos² α = 1 (hệ thức cơ bản).</li>
+                            <li>tan α = 1 / cot α (với điều kiện các giá trị có nghĩa).</li>
+                            <li>tan α · cot α = 1.</li>
+                            <li>1 + tan² α = 1 / cos² α (với cos α ≠ 0).</li>
+                            <li>1 + cot² α = 1 / sin² α (với sin α ≠ 0).</li>
+                        </ul>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>2.3. Dấu của các giá trị lượng giác theo góc phần tư</h3>
+                        <p>Trên mặt phẳng tọa độ, bốn góc phần tư được xác định như sau:</p>
+                        <table class="sign-table">
+                            <thead>
+                                <tr>
+                                    <th>Góc phần tư</th>
+                                    <th>Số đo α (rad)</th>
+                                    <th>sin α</th>
+                                    <th>cos α</th>
+                                    <th>tan α</th>
+                                    <th>cot α</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>I</td>
+                                    <td>0 < α < π/2</td>
+                                    <td>+</td>
+                                    <td>+</td>
+                                    <td>+</td>
+                                    <td>+</td>
+                                </tr>
+                                <tr>
+                                    <td>II</td>
+                                    <td>π/2 < α < π</td>
+                                    <td>+</td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>III</td>
+                                    <td>π < α < 3π/2</td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                    <td>+</td>
+                                    <td>+</td>
+                                </tr>
+                                <tr>
+                                    <td>IV</td>
+                                    <td>3π/2 < α < 2π</td>
+                                    <td>-</td>
+                                    <td>+</td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p>Cách nhớ: "Sin - I II; Cos - I IV; Tan và Cot - I III" (các giá trị dương).</p>
+                    </div>
+
+                    <div class="theory-block">
+                        <h3>2.4. Giá trị lượng giác của các góc đặc biệt</h3>
+                        <table class="special-table">
+                            <thead>
+                                <tr>
+                                    <th>α (độ)</th>
+                                    <th>0°</th>
+                                    <th>30°</th>
+                                    <th>45°</th>
+                                    <th>60°</th>
+                                    <th>90°</th>
+                                    <th>180°</th>
+                                    <th>270°</th>
+                                    <th>360°</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th>α (rad)</th>
+                                    <td>0</td>
+                                    <td>π/6</td>
+                                    <td>π/4</td>
+                                    <td>π/3</td>
+                                    <td>π/2</td>
+                                    <td>π</td>
+                                    <td>3π/2</td>
+                                    <td>2π</td>
+                                </tr>
+                                <tr>
+                                    <th>sin α</th>
+                                    <td>0</td>
+                                    <td>1/2</td>
+                                    <td>√2/2</td>
+                                    <td>√3/2</td>
+                                    <td>1</td>
+                                    <td>0</td>
+                                    <td>-1</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <th>cos α</th>
+                                    <td>1</td>
+                                    <td>√3/2</td>
+                                    <td>√2/2</td>
+                                    <td>1/2</td>
+                                    <td>0</td>
+                                    <td>-1</td>
+                                    <td>0</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <th>tan α</th>
+                                    <td>0</td>
+                                    <td>1/√3</td>
+                                    <td>1</td>
+                                    <td>√3</td>
+                                    <td>∥</td>
+                                    <td>0</td>
+                                    <td>∥</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <th>cot α</th>
+                                    <td>∥</td>
+                                    <td>√3</td>
+                                    <td>1</td>
+                                    <td>1/√3</td>
+                                    <td>0</td>
+                                    <td>∥</td>
+                                    <td>0</td>
+                                    <td>∥</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p>Ký hiệu ∥ chỉ giá trị không xác định (do mẫu số bằng 0).</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="formulas" class="content-section">
+                <div class="formulas-content">
+                    <h2>CÔNG THỨC LƯỢNG GIÁC CƠ BẢN</h2>
+                    
+                    <div class="formula-group">
+                        <h3>Hệ thức cơ bản</h3>
+                        <div class="formula-box">
+                            <p>sin² α + cos² α = 1</p>
+                            <p>tan α = sin α / cos α (với cos α ≠ 0)</p>
+                            <p>cot α = cos α / sin α (với sin α ≠ 0)</p>
+                            <p>tan α · cot α = 1 (với sin α, cos α ≠ 0)</p>
+                            <p>1 + tan² α = 1 / cos² α (với cos α ≠ 0)</p>
+                            <p>1 + cot² α = 1 / sin² α (với sin α ≠ 0)</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc đối</h3>
+                        <div class="formula-box">
+                            <p>sin(-α) = - sin α</p>
+                            <p>cos(-α) = cos α</p>
+                            <p>tan(-α) = - tan α</p>
+                            <p>cot(-α) = - cot α</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc bù</h3>
+                        <div class="formula-box">
+                            <p>sin(π - α) = sin α</p>
+                            <p>cos(π - α) = - cos α</p>
+                            <p>tan(π - α) = - tan α</p>
+                            <p>cot(π - α) = - cot α</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc phụ</h3>
+                        <div class="formula-box">
+                            <p>sin(π/2 - α) = cos α</p>
+                            <p>cos(π/2 - α) = sin α</p>
+                            <p>tan(π/2 - α) = cot α</p>
+                            <p>cot(π/2 - α) = tan α</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc hơn kém π</h3>
+                        <div class="formula-box">
+                            <p>sin(π + α) = - sin α</p>
+                            <p>cos(π + α) = - cos α</p>
+                            <p>tan(π + α) = tan α</p>
+                            <p>cot(π + α) = cot α</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc hơn kém π/2</h3>
+                        <div class="formula-box">
+                            <p>sin(π/2 + α) = cos α</p>
+                            <p>cos(π/2 + α) = - sin α</p>
+                            <p>tan(π/2 + α) = - cot α</p>
+                            <p>cot(π/2 + α) = - tan α</p>
+                        </div>
+                    </div>
+
+                    <div class="formula-group">
+                        <h3>Góc sai khác 2π</h3>
+                        <div class="formula-box">
+                            <p>sin(α + k·2π) = sin α</p>
+                            <p>cos(α + k·2π) = cos α</p>
+                            <p>tan(α + k·π) = tan α</p>
+                            <p>cot(α + k·π) = cot α</p>
+                            <p class="note">(k là số nguyên)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="exercises" class="content-section">
+                <div class="exercises-content">
+                    <h2>BÀI TẬP VẬN DỤNG</h2>
+                    
+                    <div class="exercise-block">
+                        <h3>Bài tập 1: Chuyển đổi đơn vị</h3>
+                        <p>Chuyển đổi các số đo sau từ độ sang radian và từ radian sang độ:</p>
+                        <div class="exercise-formula">
+                            <p>a) 30°</p>
+                            <p>b) 135°</p>
+                            <p>c) 5π/6 rad</p>
+                            <p>d) 3π/4 rad</p>
+                        </div>
+                        <button class="show-solution-btn" data-solution="1">Xem đáp án</button>
+                        <div class="solution-content" id="solution-1" style="display: none;">
+                            <p><strong>Đáp án:</strong></p>
+                            <p>a) 30° = 30 × (π/180) = π/6 rad</p>
+                            <p>b) 135° = 135 × (π/180) = 3π/4 rad</p>
+                            <p>c) 5π/6 rad = (5π/6) × (180/π) = 150°</p>
+                            <p>d) 3π/4 rad = (3π/4) × (180/π) = 135°</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-block">
+                        <h3>Bài tập 2: Xác định dấu</h3>
+                        <p>Xác định dấu của sin, cos, tan, cot với các góc sau:</p>
+                        <div class="exercise-formula">
+                            <p>a) 100°</p>
+                            <p>b) 250°</p>
+                            <p>c) -50°</p>
+                            <p>d) 7π/4 rad</p>
+                        </div>
+                        <button class="show-solution-btn" data-solution="2">Xem đáp án</button>
+                        <div class="solution-content" id="solution-2" style="display: none;">
+                            <p><strong>Đáp án:</strong></p>
+                            <p>a) 100° (góc phần tư II): sin (+), cos (-), tan (-), cot (-)</p>
+                            <p>b) 250° (góc phần tư III): sin (-), cos (-), tan (+), cot (+)</p>
+                            <p>c) -50° tương đương 310° (góc phần tư IV): sin (-), cos (+), tan (-), cot (-)</p>
+                            <p>d) 7π/4 rad = 315° (góc phần tư IV): sin (-), cos (+), tan (-), cot (-)</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-block">
+                        <h3>Bài tập 3: Tính giá trị lượng giác</h3>
+                        <p>Cho sin α = 3/5 với 0 < α < π/2. Tính cos α, tan α, cot α.</p>
+                        <button class="show-solution-btn" data-solution="3">Xem đáp án</button>
+                        <div class="solution-content" id="solution-3" style="display: none;">
+                            <p><strong>Đáp án:</strong></p>
+                            <p>Ta có: sin² α + cos² α = 1</p>
+                            <p>=> cos² α = 1 - sin² α = 1 - (3/5)² = 1 - 9/25 = 16/25</p>
+                            <p>Vì 0 < α < π/2 (góc phần tư I) nên cos α > 0, suy ra cos α = 4/5</p>
+                            <p>tan α = sin α / cos α = (3/5)/(4/5) = 3/4</p>
+                            <p>cot α = 1/tan α = 4/3</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-block">
+                        <h3>Bài tập 4: Rút gọn biểu thức</h3>
+                        <p>Rút gọn biểu thức: A = sin(π + α) + cos(π/2 + α) - tan(π - α)</p>
+                        <button class="show-solution-btn" data-solution="4">Xem đáp án</button>
+                        <div class="solution-content" id="solution-4" style="display: none;">
+                            <p><strong>Đáp án:</strong></p>
+                            <p>sin(π + α) = - sin α</p>
+                            <p>cos(π/2 + α) = - sin α</p>
+                            <p>tan(π - α) = - tan α</p>
+                            <p>=> A = (- sin α) + (- sin α) - (- tan α) = -2 sin α + tan α</p>
+                            <p>Vậy A = tan α - 2 sin α</p>
+                        </div>
+                    </div>
+
+                    <div class="exercise-block">
+                        <h3>Bài tập 5: Tìm góc thỏa mãn</h3>
+                        <p>Tìm số đo α (0 ≤ α ≤ 2π) để sin α = -√2/2.</p>
+                        <button class="show-solution-btn" data-solution="5">Xem đáp án</button>
+                        <div class="solution-content" id="solution-5" style="display: none;">
+                            <p><strong>Đáp án:</strong></p>
+                            <p>sin α = -√2/2 = sin(-π/4) = sin(5π/4) = sin(7π/4)</p>
+                            <p>Trong đoạn [0; 2π], sin α = -√2/2 tại các góc:</p>
+                            <p>α = 5π/4 và α = 7π/4</p>
+                            <p>Vậy α = 225° hoặc α = 315°</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tools" class="content-section">
+                <div class="tools-content">
+                    <h2>CÔNG CỤ TƯƠNG TÁC</h2>
+                    
+                    <div class="tool-card">
+                        <h3>Máy tính giá trị lượng giác</h3>
+                        <p>Nhập số đo góc và chọn đơn vị để tính sin, cos, tan, cot</p>
+                        <div class="calculator">
+                            <input type="number" id="angle-value" placeholder="Nhập số đo góc" step="any">
+                            <select id="angle-unit">
+                                <option value="degree">Độ (°)</option>
+                                <option value="radian">Radian (rad)</option>
+                            </select>
+                            <button id="calculate-btn">Tính giá trị</button>
+                            <div class="result" id="calc-result"></div>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>Xác định dấu của giá trị lượng giác</h3>
+                        <p>Nhập góc để biết sin, cos, tan, cot dương hay âm</p>
+                        <div class="sign-checker">
+                            <input type="number" id="sign-angle" placeholder="Nhập số đo góc" step="any">
+                            <select id="sign-unit">
+                                <option value="degree">Độ (°)</option>
+                                <option value="radian">Radian (rad)</option>
+                            </select>
+                            <button id="sign-btn">Xác định dấu</button>
+                            <div class="result" id="sign-result"></div>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>Chuyển đổi đơn vị góc</h3>
+                        <p>Chuyển đổi giữa độ và radian</p>
+                        <div class="converter">
+                            <input type="number" id="convert-value" placeholder="Nhập số đo" step="any">
+                            <select id="convert-from">
+                                <option value="degree">Độ (°) sang Radian</option>
+                                <option value="radian">Radian (rad) sang Độ</option>
+                            </select>
+                            <button id="convert-btn">Chuyển đổi</button>
+                            <div class="result" id="convert-result"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>PSG4-3arsenal | Học lượng giác một cách có hệ thống</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
